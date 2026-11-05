@@ -20,6 +20,10 @@ const workshopDetails: Record<string, { title: string; dataPath: string }> = {
     title: 'VPL Fraserview Branch',
     dataPath: '260926/260926.json',
   },
+  261031: {
+    title: 'VPL Kitsilano',
+    dataPath: '261031/261031.json',
+  },
 };
 
 export default function PhotosPage() {

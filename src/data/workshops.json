@@ -2,19 +2,6 @@
   "workshops": [
     {
       "type": "registration",
-      "name": "Join our Free October Workshop",
-      "message": [
-        "October 31st, 2026",
-        "10am-12pm",
-        "VPL - Kitsilano Branch - 2425 MacDonald St, Vancouver, BC V6K3X2",
-        "For people with lived/living experience of mental health and/or substance use challenges."
-      ],
-      "newTab": false,
-      "url": "https://forms.gle/dQurbR5fqcUbATo48",
-      "hide": false
-    },
-    {
-      "type": "registration",
       "name": "Join our Free November Workshop",
       "message": [
         "November 28th, 2026",
@@ -41,17 +28,17 @@
     },
     {
       "type": "workshop",
-      "name": "Marpole Neighborhood House",
-      "image": "/images/workshops/mnh/IMG_5056.jpg",
+      "name": "October 2026 Workshop",
       "message": "",
-      "data": "mnh/mnh.json"
+      "image": "/images/workshops/261031/01.png",
+      "data": "261031/261031.json"
     },
     {
       "type": "workshop",
-      "name": "VPL Kitsilano",
-      "image": "/images/workshops/kits/IMG_5215.jpg",
+      "name": "September 2026 Workshop",
       "message": "",
-      "data": "kits/kits.json"
+      "image": "/images/workshops/260926/01.png",
+      "data": "260926/260926.json"
     },
     {
       "type": "workshop",
@@ -62,10 +49,17 @@
     },
     {
       "type": "workshop",
-      "name": "September 2026 Workshop",
+      "name": "VPL Kitsilano",
+      "image": "/images/workshops/kits/IMG_5215.jpg",
       "message": "",
-      "image": "/images/workshops/260926/01.png",
-      "data": "260926/260926.json"
+      "data": "kits/kits.json"
+    },
+    {
+      "type": "workshop",
+      "name": "Marpole Neighborhood House",
+      "image": "/images/workshops/mnh/IMG_5056.jpg",
+      "message": "",
+      "data": "mnh/mnh.json"
     }
   ]
 }
