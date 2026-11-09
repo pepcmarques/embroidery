@@ -6,6 +6,13 @@
       "image": "/images/exhibitions/mnh/cartaz.png",
       "message": "",
       "data": "exhibitions/mnh/mnh.json"
+    },
+    {
+      "type": "exhibition",
+      "name": "Surrey 2026",
+      "image": "/images/exhibitions/2026Surrey/01.jpg",
+      "message": "",
+      "data": "exhibitions/2026Surrey/2026Surrey.json"
     }
   ]
 }

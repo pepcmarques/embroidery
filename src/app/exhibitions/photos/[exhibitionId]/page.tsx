@@ -8,7 +8,11 @@ const workshopDetails: Record<string, { title: string; dataPath: string }> = {
   mnh: {
     title: 'Marpole Neighbourhood House',
     dataPath: 'exhibitions/mnh/mnh.json',
-  }
+  },
+  '2026Surrey': {
+    title: 'Surrey 2026',
+    dataPath: 'exhibitions/2026Surrey/2026Surrey.json',
+  },
 };
 
 export default function PhotosPage() {

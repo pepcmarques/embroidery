@@ -1,29 +1,5 @@
 [
   {
-    "type": "item",
-    "item": {
-      "name": "PMS",
-      "image": "/images/products/embroidery/tpm.jpg",
-      "artist": "Rachel Torres",
-      "price": 99.99,
-      "category": "embroidery",
-      "stock": 1,
-      "isActive": true
-    }
-  },
-  {
-    "type": "item",
-    "item": {
-      "name": "Scorpions",
-      "image": "/images/products/embroidery/scorpio.png",
-      "artist": "Rachel Torres",
-      "price": 99.99,
-      "category": "embroidery",
-      "stock": 1,
-      "isActive": true
-    }
-  },
-  {
     "type": "group",
     "name": "Brazil - Orixas and Saints",
     "items": [
@@ -190,21 +166,6 @@
   },
   {
     "type": "group",
-    "name": "Animals",
-    "items": [
-      {
-        "name": "Snake",
-        "image": "/images/products/embroidery/snake.jpg",
-        "artist": "Rachel Torres",
-        "price": 99.99,
-        "category": "embroidery",
-        "stock": 1,
-        "isActive": true
-      }
-    ]
-  },
-  {
-    "type": "group",
     "name": "Goblin",
     "items": [
       {
@@ -352,8 +313,56 @@
   },
   {
     "type": "group",
+    "name": "Animals",
+    "items": [
+      {
+        "name": "Snake",
+        "image": "/images/products/embroidery/snake.jpg",
+        "artist": "Rachel Torres",
+        "price": 99.99,
+        "category": "embroidery",
+        "stock": 1,
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "item": {
+      "name": "PMS",
+      "image": "/images/products/embroidery/tpm.jpg",
+      "artist": "Rachel Torres",
+      "price": 99.99,
+      "category": "embroidery",
+      "stock": 1,
+      "isActive": true
+    }
+  },
+  {
+    "type": "item",
+    "item": {
+      "name": "Scorpions",
+      "image": "/images/products/embroidery/scorpio.png",
+      "artist": "Rachel Torres",
+      "price": 99.99,
+      "category": "embroidery",
+      "stock": 1,
+      "isActive": true
+    }
+  },
+  {
+    "type": "group",
     "name": "Personalized Gifts",
     "items": [
+      {
+        "name": "Marpole Neighborhood House",
+        "image": "/images/products/embroidery/mnh.jpg",
+        "artist": "Rachel Torres",
+        "price": 99.99,
+        "category": "embroidery",
+        "stock": 1,
+        "isActive": true
+      },
       {
         "name": "Fox",
         "image": "/images/products/embroidery/fox.jpg",
@@ -375,15 +384,6 @@
       {
         "name": "Wedding Couple",
         "image": "/images/products/embroidery/Couple.jpg",
-        "artist": "Rachel Torres",
-        "price": 99.99,
-        "category": "embroidery",
-        "stock": 1,
-        "isActive": true
-      },
-      {
-        "name": "Marpole Neighborhood House",
-        "image": "/images/products/embroidery/mnh.jpg",
         "artist": "Rachel Torres",
         "price": 99.99,
         "category": "embroidery",
