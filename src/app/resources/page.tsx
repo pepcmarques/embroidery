@@ -20,6 +20,21 @@ export default function Resources() {
     },
   ];
 
+  const videos = [
+    {
+      title: 'How to Make a Button: Part 1',
+      embedUrl: 'https://www.youtube.com/embed/xp31bph93GI',
+    },
+    {
+      title: 'How to Make a Button: Part 2',
+      embedUrl: 'https://www.youtube.com/embed/DfrXtqSPZBE',
+    },
+    {
+      title: 'How to Make a Button: Part 3',
+      embedUrl: 'https://www.youtube.com/embed/lSwIR_TBGEc',
+    },
+  ];
+
   return (
     <div
       className="bg-embroidery-surface"
@@ -47,6 +62,32 @@ export default function Resources() {
                 {resource.name}
               </div>
             </Link>
+          ))}
+        </div>
+      </section>
+
+      <section id="button-videos" className="pb-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-8">
+          <h2 className="text-3xl md:text-4xl font-bold text-embroidery-primary mb-4">
+            How to Make a Button
+          </h2>
+        </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {videos.map((video) => (
+            <div
+              key={video.embedUrl}
+              className="overflow-hidden rounded-lg bg-embroidery-background shadow-md"
+            >
+              <div className="aspect-video">
+                <iframe
+                  src={video.embedUrl}
+                  title={video.title}
+                  className="h-full w-full"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                />
+              </div>
+            </div>
           ))}
         </div>
       </section>
