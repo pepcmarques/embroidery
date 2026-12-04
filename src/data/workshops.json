@@ -2,19 +2,6 @@
   "workshops": [
     {
       "type": "registration",
-      "name": "Join our Free November Workshop",
-      "message": [
-        "November 28th, 2026",
-        "10:30am-12:30pm",
-        "Kitsilano Neighborhood House, 2305 W 7th Ave, Vancouver",
-        "For people with lived/living experience of mental health and/or substance use challenges."
-      ],
-      "newTab": false,
-      "url": "https://forms.gle/1owMWhwnnRSAkCJJ8",
-      "hide": false
-    },
-    {
-      "type": "registration",
       "name": "Join our Free January Workshop",
       "message": [
         "January 16th, 2027",
@@ -25,6 +12,13 @@
       "newTab": false,
       "url": "https://forms.gle/vgH94UpQHeQVPBgHA",
       "hide": false
+    },
+    {
+      "type": "workshop",
+      "name": "November 2026 Workshop",
+      "message": "",
+      "image": "/images/workshops/261128/poster3.png",
+      "data": "261128/261128.json"
     },
     {
       "type": "workshop",

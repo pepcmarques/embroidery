@@ -109,7 +109,7 @@ export default function WorkshopsPage() {
                 {index === 0 && workshop.type === 'registration' && (
                   <div className="mt-4 flex justify-center">
                     <Image
-                      src="/images/posters/poster3.png"
+                      src="/images/posters/poster4.png"
                       alt="Workshop"
                       width={150}
                       height={150}
