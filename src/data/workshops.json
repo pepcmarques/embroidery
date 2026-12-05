@@ -2,12 +2,11 @@
   "workshops": [
     {
       "type": "registration",
-      "name": "Join our Free January Workshop",
+      "name": "January Workshop",
       "message": [
         "January 16th, 2027",
         "10am-12pm",
-        "VPL Fraserview Branch, 1950 Argyle Ave, Vancouver",
-        "For people with lived/living experience of mental health and/or substance use challenges."
+        "VPL Fraserview Branch, 1950 Argyle Ave, Vancouver"
       ],
       "newTab": false,
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdKdJ2Aj3aUE08BhIOMTEz1NmJ7vTZwfsH54b-09Kh8yUKj9w/viewform?usp=publish-editor",
